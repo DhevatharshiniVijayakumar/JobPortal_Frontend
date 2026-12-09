@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import "./Dashboard.css";
 
-const API = "http://localhost:5001";
+const API = "https://jobportal-backend-3v7s.onrender.com";
 
 function JobSeekerDashboard() {
   const navigate = useNavigate();

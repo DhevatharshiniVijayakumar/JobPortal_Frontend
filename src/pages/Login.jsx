@@ -7,8 +7,7 @@ import {
 } from "lucide-react";
 import "../Auth.css";
 
-const API_URL = "http://localhost:5001/api/auth";
-
+const API_URL = "https://jobportal-backend-3v7s.onrender.com/api/auth";
 function Login() {
   const navigate = useNavigate();
 
